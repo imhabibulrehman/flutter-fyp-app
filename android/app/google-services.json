@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "42407281357",
+    "project_id": "vehicletrackingapp-1ee05",
+    "storage_bucket": "vehicletrackingapp-1ee05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42407281357:android:4d72eddff06ef4c8009f84",
+        "android_client_info": {
+          "package_name": "com.example.vehicle_tracking_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "42407281357-rob2bd68r39a494rf97o65u159ajvi3k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vehicle_tracking_app",
+            "certificate_hash": "bf592a3837723b60a98aa170c95dc5c0e4dbf91a"
+          }
+        },
+        {
+          "client_id": "42407281357-7m1d2jkk5oe584g8vvvm1m0psfku096k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2bfg2vW6j9M3QlYQHuk9FkFwHXJtcWYQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "42407281357-7m1d2jkk5oe584g8vvvm1m0psfku096k.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "42407281357-et7nq1fuduefb4uh83ogfbucglgg2ttg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vehicleTrackingApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
